@@ -1,0 +1,18 @@
+#Terraform local files
+.terraform/
+*.tfstate
+*.tfstate.backup
+terraform.tfvars
+crash.log
+override.tf
+override.tf.json
+*.zip
+
+#sensitive credentials
+*.pem
+*.key
+*.credentials
+
+# Ignore Python cache (from your Lambda function)
+__pycache__/
+*.pyc
