@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Adesanya | Cybersecurity & Cloud</title>
+  <link rel="stylesheet" href="style2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="wrapper">
+    <!-- Navbar -->
+    <header>
+      <div class="logo">D<span>A</span></div>
+      <nav>
+        <ul>
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#socials">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="intro">Hello, I'm</p>
+        <h1>David <span>Adesanya</span></h1>
+        <h2>Cybersecurity & Cloud Enthusiast</h2>
+        <p class="tagline">
+          Protecting systems. Analyzing threats. Building secure cloud infrastructures.<br>
+          Passionate about resilience in the digital world.
+        </p>
+        <div class="buttons">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#contact" class="btn-secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="avatar.jpg" alt="David Adesanya">
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section card">
+      <h2>About</h2>
+      <p>
+        I’m an undergraduate student specializing in cybersecurity, threat intelligence,
+        and cloud security. I’m passionate about digital forensics, network defense,
+        and building systems that resist modern cyber threats. I'm seeking to apply my skills in cybersecurity and 
+        eager to contribute to a mission-driven security team.
+      </p>
+      <p class="achievement">🏆 Ranked in the <strong>Top 1%</strong> globally on <strong>TryHackMe</strong>, having completed multiple learning paths
+    including Cyber Defense, SOC Level 1, and Web Exploitation.</p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section card">
+      <h2>Projects</h2>
+      <ul>
+        <li>🔒 <strong>Cloud Resume Challenge</strong> — Serverless AWS portfolio using S3, CloudFront, Lambda, and DynamoDB.</li>
+        <li>🛡️ <strong>DShield Honeypot</strong> — Captured and analyzed attack data using AWS EC2 and Splunk dashboards.</li>
+        <li>☁️ <strong>Cloud Monitoring</strong> — Automated AWS security logs analysis using Lambda and CloudWatch.</li>
+      </ul>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section card">
+      <h2>Experience</h2>
+
+      <h3>🔍 Cyber Threat Intelligence Intern — Stride Inc.</h3>
+      <p class="date">June 2025 - August 2025</p>
+      <ul>
+        <li>Conducted daily security and threat intelligence collection using OpenCTI to monitor campaigns, threat actors, and vendor risks.</li>
+        <li>Performed daily credential monitoring in CrowdStrike Falcon Recon to detect compromised accounts and dark web activity.</li>
+        <li>Produced weekly intelligence briefs covering vulnerabilities, phishing campaigns, AI compromise, and threat actor operations.</li>
+        <li>Created an intelligence report and analyzed Interlock Ransomware Group targeting the education sector.</li>
+        <li>Analyzed the SharePoint ToolShell zero-day attack, mapping attacker TTPs, kill chains, and ATT&CK correlations.</li>
+        <li>Created a presentation on Cyber Threat Intelligence to the company.</li>
+      </ul>
+
+      <h3>🌐 Network Engineer Intern — Haywire Internet</h3>
+      <p class="date">May 2024 - July 2024</p>
+      <ul>
+        <li>⚙️ Configured Fortigate and Ubiquiti networks before deployment.</li>
+        <li>📡Installed Ubiquiti cameras and created fiber maps for new properties.</li>
+        <li>🧾Documentation of virtual rack on Netbox.</li>
+        <li>Updated and configuration of Ubiquiti and Mikrotik networking devices before being deployed in production.</li>
+      </ul>
+    </section>
+
+    <!--Education and Certifications-->
+    <section id="education" class="section card">
+    <h2>Education & Certifications</h2>
+
+    <div class="education-item">
+        <h3>🎓 Bachelor of Arts in Computer Science & Economics</h3>
+        <p>Wabash College | <span class="date">Aug 2023 – May 2027</span></p>
+        <ul>
+            <li>🏅 Dean’s List (2025)</li>
+            <li>💡 Coursework: Cybersecurity, Cloud Computing, Networking, Data Science</li>
+        </ul>
+    </div>
+
+    <div class="certifications">
+        <h3>📜 Certifications</h3>
+        <ul>
+            <li>🛡️ CompTIA Security+</li>
+            <li>☁️ AWS Certified Cloud Practitioner</li>
+            <li>🔐 Google Professional Cybersecurity</li>
+            <li>🧠 (ISC)² Certified in Cybersecurity (CC) Candidate</li>
+            <li>🚀 Ranked Top 1% on TryHackMe – Completed Cyber Defense and SOC Level 1 Learning Paths</li>
+        </ul>
+    </div>
+    </section>
+
+    <!--Skills-->
+    <section id="skills" class="section card">
+    <h2>Skills</h2>
+            <div class="skills-grid">
+            <div class="skill">🧠 Threat Intelligence</div>
+            <div class="skill">☁️ AWS Cloud</div>
+            <div class="skill">🔐 Network Security</div>
+            <div class="skill">💻 Linux & Scripting</div>
+            <div class="skill">🛠️ SIEM / Splunk</div>
+            <div class="skill">📡 Incident Response</div>
+            <div class="skill">🧩 Python & Boto3</div>
+        </div>
+    </section>
+
+
+    <!-- Visitor Counter -->
+    <section id="views" class="section card">
+      <h2>Visitor Counter</h2>
+      <p>You are visitor number: 
+        <span id="visitor-count" class="counter-number">Loading...</span></p>
+    </section>
+
+    <!-- Contact -->
+    <section id="socials" class="section card">
+      <h2>Connect With Me</h2>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/david-adesanya27/" target="_blank">
+            <img src="linkedin.png" alt="LinkedIn" title="LinkedIn">
+        </a>
+        <a href="https://github.com/thedavidadesanya" target="_blank">
+            <img src="github-logo.png" alt="GitHub" title="GitHub">
+        </a>
+        <a href="https://medium.com/@davidace200" target="_blank">
+            <img src="medium-logo.png" alt="Medium" title="Medium">
+        </a>
+  </div>
+    </section>
+
+    <footer>
+      <p>© 2025 David Adesanya | Built for the Cloud Resume Challenge</p>
+    </footer>
+  </div>
+
+
+<script>
+  // Replace this with your live Lambda function URL
+  const LAMBDA_URL = "https://gbrf44jyxxx5hxdfrvrcsripgy0qyqdm.lambda-url.us-east-2.on.aws/";
+
+  async function updateVisitorCounter() {
+    const counter = document.getElementById("visitor-count");
+
+    try {
+      const response = await fetch(LAMBDA_URL);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+      const data = await response.json();
+
+      // If Lambda returns { "views": 42 }, display 42
+      counter.textContent = data.views ?? "Error";
+      console.log("Visitor counter updated:", data.views);
+    } catch (err) {
+      console.error("Visitor counter error:", err);
+      counter.textContent = "Error";
+    }
+  }
+
+  // Run once on page load
+  updateVisitorCounter();
+</script>
+
+</body>
+</html>
